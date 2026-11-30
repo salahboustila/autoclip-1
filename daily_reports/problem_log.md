@@ -39,6 +39,7 @@ Top 5 first, then the rest. When the queue is empty, research new problems.
 - 2026-11-27: Narrow bag straps dig in when heavy (queue #13), weakest evidence so far -> daily_reports/2026-11-27.md
 - 2026-11-28: Home workouts use improvised gear; cheap resistance bands smell, roll, snap (queue #14) -> daily_reports/2026-11-28.md
 - 2026-11-29: Travel toiletries leak, cheap bottles have loose lids (queue #15), weak evidence -> daily_reports/2026-11-29.md
+- 2026-11-30: Tangled jewelry/flimsy boxes; Moroccan signal is name-personalized gift boxes (queue #16), weak evidence -> daily_reports/2026-11-30.md
 
 ## Known access limits
 - Reddit answers 403 to this cloud server. Amazon blocks it with a bot check. Do not try mirrors, archives or bot-check workarounds. Use web search, TikTok/Instagram via vidIQ, and AliExpress/other open pages.
