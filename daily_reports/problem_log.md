@@ -40,6 +40,10 @@ Top 5 first, then the rest. When the queue is empty, research new problems.
 - 2026-11-28: Home workouts use improvised gear; cheap resistance bands smell, roll, snap (queue #14) -> daily_reports/2026-11-28.md
 - 2026-11-29: Travel toiletries leak, cheap bottles have loose lids (queue #15), weak evidence -> daily_reports/2026-11-29.md
 - 2026-11-30: Tangled jewelry/flimsy boxes; Moroccan signal is name-personalized gift boxes (queue #16), weak evidence -> daily_reports/2026-11-30.md
+- 2026-12-01: Night period leaks; period underwear already sold in Morocco (queue #17, last queue item), weak evidence -> daily_reports/2026-12-01.md
+
+## QUEUE EMPTY as of 2026-12-01
+Next runs: research a NEW problem (never repeat any above). Follow the evidence-first format: a real quote and a link for each problem, evidence grade A/B/C, Moroccan voices preferred. Prefer problems where Jumia reviews, TikTok comments or Moroccan press show a repeated complaint.
 
 ## Known access limits
 - Reddit answers 403 to this cloud server. Amazon blocks it with a bot check. Do not try mirrors, archives or bot-check workarounds. Use web search, TikTok/Instagram via vidIQ, and AliExpress/other open pages.
