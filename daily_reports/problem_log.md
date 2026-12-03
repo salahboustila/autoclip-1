@@ -43,6 +43,7 @@ Top 5 first, then the rest. When the queue is empty, research new problems.
 - 2026-12-01: Night period leaks; period underwear already sold in Morocco (queue #17, last queue item), weak evidence -> daily_reports/2026-12-01.md
 
 - 2026-12-02: Hijab bumps from hairstyles/under-caps, caps fold and squeeze neck (new research, evidence B, French-speaking proxy voices) -> daily_reports/2026-12-02.md
+- 2026-12-03: Hammam routine carry/organize (LEAD only, evidence C, no complaints found, hammam content huge in Morocco) -> daily_reports/2026-12-03.md
 
 ## QUEUE EMPTY as of 2026-12-01
 Next runs: research a NEW problem (never repeat any above). Follow the evidence-first format: a real quote and a link for each problem, evidence grade A/B/C, Moroccan voices preferred. Prefer problems where Jumia reviews, TikTok comments or Moroccan press show a repeated complaint.
