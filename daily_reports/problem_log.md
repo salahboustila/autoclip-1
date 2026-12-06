@@ -46,6 +46,7 @@ Top 5 first, then the rest. When the queue is empty, research new problems.
 - 2026-12-03: Hammam routine carry/organize (LEAD only, evidence C, no complaints found, hammam content huge in Morocco) -> daily_reports/2026-12-03.md
 - 2026-12-04: Cheap-goods chains wished for (Primark/Action/Sephora), customs surprise on Shein/AliExpress parcels (demand lead, evidence C-B; also a cost warning for own imports) -> daily_reports/2026-12-04.md
 - 2026-12-05: Water cuts/low pressure, women carry buckets from roof tank; camping pump showers exist but no home water-cut kit (evidence B) -> daily_reports/2026-12-05.md
+- 2026-12-06: Winter laundry drying in damp homes and weak racks (grade C) -> daily_reports/2026-12-06.md
 
 ## QUEUE EMPTY as of 2026-12-01
 Next runs: research a NEW problem (never repeat any above). Follow the evidence-first format: a real quote and a link for each problem, evidence grade A/B/C, Moroccan voices preferred. Prefer problems where Jumia reviews, TikTok comments or Moroccan press show a repeated complaint.
