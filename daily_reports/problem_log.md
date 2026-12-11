@@ -51,6 +51,7 @@ Top 5 first, then the rest. When the queue is empty, research new problems.
 - 2026-12-08: Student dorm/shared-flat rooms run-down (old mattress, dusty walls, privacy); voices mostly Algerian proxy, Moroccan press only (grade C-B) -> daily_reports/2026-12-08.md
 - 2026-12-09: Fake Black Friday discounts, distrust of sale prices in Morocco (evidence A-B, Moroccan TikTok comments, trust/service problem) -> daily_reports/2026-12-09.md
 - 2026-12-10: Wedding-guest outfit pressure and caftan cost; rental already common (WEAK lead, grade C, press only) -> daily_reports/2026-12-10.md
+- 2026-12-11: Online orders arrive different from photo/size unclear; trust and returns problem (WEAK, grade C, viral reel + press) -> daily_reports/2026-12-11.md
 
 ## QUEUE EMPTY as of 2026-12-01
 Next runs: research a NEW problem (never repeat any above). Follow the evidence-first format: a real quote and a link for each problem, evidence grade A/B/C, Moroccan voices preferred. Prefer problems where Jumia reviews, TikTok comments or Moroccan press show a repeated complaint.
