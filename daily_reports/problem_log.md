@@ -53,6 +53,7 @@ Top 5 first, then the rest. When the queue is empty, research new problems.
 - 2026-12-10: Wedding-guest outfit pressure and caftan cost; rental already common (WEAK lead, grade C, press only) -> daily_reports/2026-12-10.md
 - 2026-12-11: Online orders arrive different from photo/size unclear; trust and returns problem (WEAK, grade C, viral reel + press) -> daily_reports/2026-12-11.md
 - 2026-12-12: Working women's cook-ahead/food storage and transport, plus Ramadan prep window (WEAK lead, grade C, no complaints) -> daily_reports/2026-12-12.md
+- 2026-12-13: Cold feet / winter house slippers run small (VERY WEAK lead, grade C-, web only, no voices) -> daily_reports/2026-12-13.md
 
 ## QUEUE EMPTY as of 2026-12-01
 Next runs: research a NEW problem (never repeat any above). Follow the evidence-first format: a real quote and a link for each problem, evidence grade A/B/C, Moroccan voices preferred. Prefer problems where Jumia reviews, TikTok comments or Moroccan press show a repeated complaint.
