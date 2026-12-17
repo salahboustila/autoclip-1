@@ -57,6 +57,7 @@ Top 5 first, then the rest. When the queue is empty, research new problems.
 - 2026-12-14: Cheap umbrellas rated low on Jumia, winter rain (WEAK lead, grade C, web only, related to 12-07 footwear) -> daily_reports/2026-12-14.md
 - 2026-12-15: NO NEW EVIDENCED PROBLEM (phone cases, gas canisters checked; nothing supported). Report lists options; vidIQ credits ~10 -> daily_reports/2026-12-15.md
 - 2026-12-16: Hijab/scarf wrinkles and morning ironing (VERY WEAK lead, grade C-, web only, no voices) -> daily_reports/2026-12-16.md
+- 2026-12-17: Spin-mop/bucket kits rated low on Jumia, broken or missing parts (WEAK lead, grade C, web only) -> daily_reports/2026-12-17.md
 
 ## QUEUE EMPTY as of 2026-12-01
 Next runs: research a NEW problem (never repeat any above). Follow the evidence-first format: a real quote and a link for each problem, evidence grade A/B/C, Moroccan voices preferred. Prefer problems where Jumia reviews, TikTok comments or Moroccan press show a repeated complaint.
