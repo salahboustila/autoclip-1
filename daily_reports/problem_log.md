@@ -67,3 +67,4 @@ Next runs: research a NEW problem (never repeat any above). Follow the evidence-
 ## Known access limits
 - Reddit answers 403 to this cloud server. Amazon blocks it with a bot check. Do not try mirrors, archives or bot-check workarounds. Use web search, TikTok/Instagram via vidIQ, and AliExpress/other open pages.
 - vidIQ credits: 5 per call, plan credits renew monthly (150 as of 2026-11-23, next reset 2026-12-23). Check balance first; use at most 2 calls per day (aim for about 1 on average) and skip vidIQ if under 15 credits. The comment tool is now mcp__vidIQ__vidiq_tiktok_comment_list (param postUrl).
+- vidIQ daily claim (added 2026-12-19): call mcp__vidIQ__vidiq_daily_credits_claim once per UTC day first. It adds +20 free credits (allowed for scheduled tasks), so about 2 vidIQ calls per day are possible again.
