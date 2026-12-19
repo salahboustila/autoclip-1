@@ -59,6 +59,7 @@ Top 5 first, then the rest. When the queue is empty, research new problems.
 - 2026-12-16: Hijab/scarf wrinkles and morning ironing (VERY WEAK lead, grade C-, web only, no voices) -> daily_reports/2026-12-16.md
 - 2026-12-17: Spin-mop/bucket kits rated low on Jumia, broken or missing parts (WEAK lead, grade C, web only) -> daily_reports/2026-12-17.md
 - 2026-12-18: Cheap phone cables break/low Jumia ratings (VERY WEAK lead, grade C-, web only; chargers = safety/certification risk) -> daily_reports/2026-12-18.md
+- 2026-12-19: Ordering friction with small online sellers (how to order, delivery price/coverage, unanswered messages) (evidence B, Moroccan TikTok comments, service problem) -> daily_reports/2026-12-19.md
 
 ## QUEUE EMPTY as of 2026-12-01
 Next runs: research a NEW problem (never repeat any above). Follow the evidence-first format: a real quote and a link for each problem, evidence grade A/B/C, Moroccan voices preferred. Prefer problems where Jumia reviews, TikTok comments or Moroccan press show a repeated complaint.
