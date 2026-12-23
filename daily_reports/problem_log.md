@@ -62,6 +62,7 @@ Top 5 first, then the rest. When the queue is empty, research new problems.
 - 2026-12-19: Ordering friction with small online sellers (how to order, delivery price/coverage, unanswered messages) (evidence B, Moroccan TikTok comments, service problem) -> daily_reports/2026-12-19.md
 - 2026-12-20, 2026-12-21: NO REPORT (jobs fired but no file was written).
 - 2026-12-22: Heavy daily cooking/dishes/laundry burden on hands and time; viral Moroccan kitchen-rant debate (evidence B-, values debate) -> daily_reports/2026-12-22.md
+- 2026-12-23: Pre-Ramadan price stress and last-minute rush; women pre-buy supplies (evidence C+/B-, Algerian-sounding proxy voices, seasonal window January) -> daily_reports/2026-12-23.md
 
 ## QUEUE EMPTY as of 2026-12-01
 Next runs: research a NEW problem (never repeat any above). Follow the evidence-first format: a real quote and a link for each problem, evidence grade A/B/C, Moroccan voices preferred. Prefer problems where Jumia reviews, TikTok comments or Moroccan press show a repeated complaint.
