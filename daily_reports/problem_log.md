@@ -65,6 +65,7 @@ Top 5 first, then the rest. When the queue is empty, research new problems.
 - 2026-12-23: Pre-Ramadan price stress and last-minute rush; women pre-buy supplies (evidence C+/B-, Algerian-sounding proxy voices, seasonal window January) -> daily_reports/2026-12-23.md
 - 2026-12-24: Distrust of ad-sold gadgets, copy vs original (WEAK lead, grade C, Maghreb proxy); NOTE vidiq_instagram_comment_list now works and credits ~225 -> daily_reports/2026-12-24.md
 - 2026-12-25: NO NEW EVIDENCED PROBLEM (IG reels were entertainment; the one rant was a family conflict, not used). IG comment tool gives ~15 comments/call -> daily_reports/2026-12-25.md
+- 2026-12-26: NO NEW EVIDENCED PROBLEM; found that searching by Moroccan creator handles (creatorHandles) surfaces Moroccan content; lead: ghofrane.kada1 balcony-renovation contractor rant (comments not read) -> daily_reports/2026-12-26.md
 
 ## QUEUE EMPTY as of 2026-12-01
 Next runs: research a NEW problem (never repeat any above). Follow the evidence-first format: a real quote and a link for each problem, evidence grade A/B/C, Moroccan voices preferred. Prefer problems where Jumia reviews, TikTok comments or Moroccan press show a repeated complaint.
